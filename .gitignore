@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+.vscode/
+
+# Personal secrets and runtime state
+config/deepseek.json
+user_data/
+
+# User-supplied problem content is not redistributed by this repository
+problems/*
+!problems/.gitkeep

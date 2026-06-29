@@ -1,0 +1,10 @@
+{
+  "account_name": "",
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-v4-flash",
+  "temperature": 0.1,
+  "timeout_seconds": 60,
+  "proxy": "",
+  "local_port": 8766
+}
